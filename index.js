@@ -5,7 +5,7 @@ getRandomRecipe();
 
 
 async function getRandomRecipe() {
-    const response = await fetch('https://rke143week11.onrender.com/random');
+    const response = await fetch('https://week11-zlmu.onrender.com/random');
     const recipe = await response.json();
 
     const recipeName = recipe.recipe.recipename;
